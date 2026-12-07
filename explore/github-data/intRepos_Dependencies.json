@@ -12371,6 +12371,998 @@
                                 }
                             ]
                         }
+                    },
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@babel/code-frame",
+                                    "repository": {
+                                        "nameWithOwner": "babel/babel"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@babel/generator",
+                                    "repository": {
+                                        "nameWithOwner": "babel/babel"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@babel/helper-globals",
+                                    "repository": {
+                                        "nameWithOwner": "babel/babel"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@babel/helper-module-imports",
+                                    "repository": {
+                                        "nameWithOwner": "babel/babel"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@babel/helper-string-parser",
+                                    "repository": {
+                                        "nameWithOwner": "babel/babel"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@babel/helper-validator-identifier",
+                                    "repository": {
+                                        "nameWithOwner": "babel/babel"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@babel/parser",
+                                    "repository": {
+                                        "nameWithOwner": "babel/babel"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@babel/runtime",
+                                    "repository": {
+                                        "nameWithOwner": "babel/babel"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@babel/template",
+                                    "repository": {
+                                        "nameWithOwner": "babel/babel"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@babel/traverse",
+                                    "repository": {
+                                        "nameWithOwner": "babel/babel"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@babel/types",
+                                    "repository": {
+                                        "nameWithOwner": "babel/babel"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@cypress/request",
+                                    "repository": {
+                                        "nameWithOwner": "cypress-io/request"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@cypress/vite-dev-server",
+                                    "repository": {
+                                        "nameWithOwner": "cypress-io/cypress"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@cypress/xvfb",
+                                    "repository": {
+                                        "nameWithOwner": "cypress-io/xvfb"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@emnapi/runtime",
+                                    "repository": {
+                                        "nameWithOwner": "toyobayashi/emnapi"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@emotion/babel-plugin",
+                                    "repository": {
+                                        "nameWithOwner": "emotion-js/emotion"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@emotion/cache",
+                                    "repository": {
+                                        "nameWithOwner": "emotion-js/emotion"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@emotion/hash",
+                                    "repository": {
+                                        "nameWithOwner": "emotion-js/emotion"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@emotion/is-prop-valid",
+                                    "repository": {
+                                        "nameWithOwner": "emotion-js/emotion"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@emotion/memoize",
+                                    "repository": {
+                                        "nameWithOwner": "emotion-js/emotion"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@emotion/react",
+                                    "repository": {
+                                        "nameWithOwner": "emotion-js/emotion"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@emotion/serialize",
+                                    "repository": {
+                                        "nameWithOwner": "emotion-js/emotion"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@emotion/sheet",
+                                    "repository": {
+                                        "nameWithOwner": "emotion-js/emotion"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@emotion/styled",
+                                    "repository": {
+                                        "nameWithOwner": "emotion-js/emotion"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@emotion/unitless",
+                                    "repository": {
+                                        "nameWithOwner": "emotion-js/emotion"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@emotion/use-insertion-effect-with-fallbacks",
+                                    "repository": {
+                                        "nameWithOwner": "emotion-js/emotion"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@emotion/utils",
+                                    "repository": {
+                                        "nameWithOwner": "emotion-js/emotion"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@emotion/weak-memoize",
+                                    "repository": {
+                                        "nameWithOwner": "emotion-js/emotion"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@fontsource/roboto",
+                                    "repository": {
+                                        "nameWithOwner": "fontsource/fontsource"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/colour",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/colour"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-darwin-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-darwin-x64",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-freebsd-wasm32",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-libvips-darwin-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp-libvips"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-libvips-darwin-x64",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp-libvips"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-libvips-linux-arm",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp-libvips"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-libvips-linux-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp-libvips"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-libvips-linux-ppc64",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp-libvips"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-libvips-linux-riscv64",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp-libvips"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-libvips-linux-s390x",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp-libvips"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-libvips-linux-x64",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp-libvips"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-libvips-linuxmusl-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp-libvips"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-libvips-linuxmusl-x64",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp-libvips"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-linux-arm",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-linux-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-linux-ppc64",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-linux-riscv64",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-linux-s390x",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-linux-x64",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-linuxmusl-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-linuxmusl-x64",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-wasm32",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-webcontainers-wasm32",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-win32-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-win32-ia32",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@img/sharp-win32-x64",
+                                    "repository": {
+                                        "nameWithOwner": "lovell/sharp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@jridgewell/gen-mapping",
+                                    "repository": {
+                                        "nameWithOwner": "jridgewell/sourcemaps"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@jridgewell/resolve-uri",
+                                    "repository": {
+                                        "nameWithOwner": "jridgewell/resolve-uri"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@jridgewell/source-map",
+                                    "repository": {
+                                        "nameWithOwner": "jridgewell/source-map"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@jridgewell/sourcemap-codec",
+                                    "repository": {
+                                        "nameWithOwner": "jridgewell/sourcemaps"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@jridgewell/trace-mapping",
+                                    "repository": {
+                                        "nameWithOwner": "jridgewell/sourcemaps"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@kurkle/color",
+                                    "repository": {
+                                        "nameWithOwner": "kurkle/color"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mapbox/point-geometry",
+                                    "repository": {
+                                        "nameWithOwner": "mapbox/point-geometry"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mapbox/vector-tile",
+                                    "repository": {
+                                        "nameWithOwner": "mapbox/vector-tile-js"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/core-downloads-tracker",
+                                    "repository": {
+                                        "nameWithOwner": "mui/material-ui"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/icons-material",
+                                    "repository": {
+                                        "nameWithOwner": "mui/material-ui"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/material",
+                                    "repository": {
+                                        "nameWithOwner": "mui/material-ui"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/private-theming",
+                                    "repository": {
+                                        "nameWithOwner": "mui/material-ui"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/private-theming",
+                                    "repository": {
+                                        "nameWithOwner": "mui/material-ui"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/styled-engine",
+                                    "repository": {
+                                        "nameWithOwner": "mui/material-ui"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/styled-engine",
+                                    "repository": {
+                                        "nameWithOwner": "mui/material-ui"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/system",
+                                    "repository": {
+                                        "nameWithOwner": "mui/material-ui"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/system",
+                                    "repository": {
+                                        "nameWithOwner": "mui/material-ui"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/types",
+                                    "repository": {
+                                        "nameWithOwner": "mui/material-ui"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/types",
+                                    "repository": {
+                                        "nameWithOwner": "mui/material-ui"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/utils",
+                                    "repository": {
+                                        "nameWithOwner": "mui/material-ui"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/utils",
+                                    "repository": {
+                                        "nameWithOwner": "mui/material-ui"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/x-data-grid",
+                                    "repository": {
+                                        "nameWithOwner": "mui/mui-x"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/x-date-pickers",
+                                    "repository": {
+                                        "nameWithOwner": "mui/mui-x"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/x-internals",
+                                    "repository": {
+                                        "nameWithOwner": "mui/mui-x"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@next/env",
+                                    "repository": {
+                                        "nameWithOwner": "vercel/next.js"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@next/swc-darwin-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "vercel/next.js"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@next/swc-darwin-x64",
+                                    "repository": {
+                                        "nameWithOwner": "vercel/next.js"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@next/swc-linux-arm64-gnu",
+                                    "repository": {
+                                        "nameWithOwner": "vercel/next.js"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@next/swc-linux-arm64-musl",
+                                    "repository": {
+                                        "nameWithOwner": "vercel/next.js"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@next/swc-linux-x64-gnu",
+                                    "repository": {
+                                        "nameWithOwner": "vercel/next.js"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@next/swc-linux-x64-musl",
+                                    "repository": {
+                                        "nameWithOwner": "vercel/next.js"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@next/swc-win32-arm64-msvc",
+                                    "repository": {
+                                        "nameWithOwner": "vercel/next.js"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@next/swc-win32-x64-msvc",
+                                    "repository": {
+                                        "nameWithOwner": "vercel/next.js"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@oxc-project/types",
+                                    "repository": {
+                                        "nameWithOwner": "oxc-project/oxc"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@popperjs/core",
+                                    "repository": {
+                                        "nameWithOwner": "floating-ui/floating-ui"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@protomaps/basemaps",
+                                    "repository": {
+                                        "nameWithOwner": "protomaps/basemaps"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@reduxjs/toolkit",
+                                    "repository": {
+                                        "nameWithOwner": "reduxjs/redux-toolkit"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@rolldown/binding-android-arm-eabi",
+                                    "repository": {
+                                        "nameWithOwner": "rolldown/rolldown"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@rolldown/binding-android-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "rolldown/rolldown"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@rolldown/binding-darwin-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "rolldown/rolldown"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@rolldown/binding-darwin-x64",
+                                    "repository": {
+                                        "nameWithOwner": "rolldown/rolldown"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@rolldown/binding-freebsd-x64",
+                                    "repository": {
+                                        "nameWithOwner": "rolldown/rolldown"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@rolldown/binding-linux-arm-gnueabihf",
+                                    "repository": {
+                                        "nameWithOwner": "rolldown/rolldown"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@rolldown/binding-linux-arm64-gnu",
+                                    "repository": {
+                                        "nameWithOwner": "rolldown/rolldown"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@cypress/vite-dev-server",
+                                    "repository": {
+                                        "nameWithOwner": "cypress-io/cypress"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@emotion/cache",
+                                    "repository": {
+                                        "nameWithOwner": "emotion-js/emotion"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@emotion/react",
+                                    "repository": {
+                                        "nameWithOwner": "emotion-js/emotion"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@emotion/styled",
+                                    "repository": {
+                                        "nameWithOwner": "emotion-js/emotion"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@fontsource/roboto",
+                                    "repository": {
+                                        "nameWithOwner": "fontsource/fontsource"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/icons-material",
+                                    "repository": {
+                                        "nameWithOwner": "mui/material-ui"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/material",
+                                    "repository": {
+                                        "nameWithOwner": "mui/material-ui"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/x-data-grid",
+                                    "repository": {
+                                        "nameWithOwner": "mui/mui-x"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/x-date-pickers",
+                                    "repository": {
+                                        "nameWithOwner": "mui/mui-x"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@reduxjs/toolkit",
+                                    "repository": {
+                                        "nameWithOwner": "reduxjs/redux-toolkit"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@types/leaflet",
+                                    "repository": {
+                                        "nameWithOwner": "DefinitelyTyped/DefinitelyTyped"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@types/qrcode",
+                                    "repository": {
+                                        "nameWithOwner": "DefinitelyTyped/DefinitelyTyped"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@types/react",
+                                    "repository": {
+                                        "nameWithOwner": "DefinitelyTyped/DefinitelyTyped"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@types/react-dom",
+                                    "repository": {
+                                        "nameWithOwner": "DefinitelyTyped/DefinitelyTyped"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@types/react-grid-layout",
+                                    "repository": {
+                                        "nameWithOwner": "DefinitelyTyped/DefinitelyTyped"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@types/react-redux",
+                                    "repository": {
+                                        "nameWithOwner": "DefinitelyTyped/DefinitelyTyped"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "chartjs-adapter-moment",
+                                    "repository": {
+                                        "nameWithOwner": "chartjs/chartjs-adapter-moment"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "chartjs-plugin-annotation",
+                                    "repository": {
+                                        "nameWithOwner": "chartjs/chartjs-plugin-annotation"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "cypress",
+                                    "repository": {
+                                        "nameWithOwner": "cypress-io/cypress"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "dayjs",
+                                    "repository": {
+                                        "nameWithOwner": "iamkun/dayjs"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "fflate",
+                                    "repository": {
+                                        "nameWithOwner": "101arrowz/fflate"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "hls.js",
+                                    "repository": {
+                                        "nameWithOwner": "video-dev/hls.js"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "leaflet",
+                                    "repository": {
+                                        "nameWithOwner": "Leaflet/Leaflet"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "next",
+                                    "repository": {
+                                        "nameWithOwner": "vercel/next.js"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "pmtiles",
+                                    "repository": {
+                                        "nameWithOwner": "protomaps/PMTiles"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "protomaps-leaflet",
+                                    "repository": {
+                                        "nameWithOwner": "protomaps/protomaps-leaflet"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "qr-scanner",
+                                    "repository": {
+                                        "nameWithOwner": "nimiq/qr-scanner"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "qrcode",
+                                    "repository": {
+                                        "nameWithOwner": "soldair/node-qrcode"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "react",
+                                    "repository": {
+                                        "nameWithOwner": "react/react"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "react-dom",
+                                    "repository": {
+                                        "nameWithOwner": "react/react"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "react-grid-layout",
+                                    "repository": {
+                                        "nameWithOwner": "react-grid-layout/react-grid-layout"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "react-redux",
+                                    "repository": {
+                                        "nameWithOwner": "reduxjs/react-redux"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "react-to-print",
+                                    "repository": {
+                                        "nameWithOwner": "MatthewHerbst/react-to-print"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "redux-persist",
+                                    "repository": {
+                                        "nameWithOwner": "endograph/redux-persist"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "stylis",
+                                    "repository": {
+                                        "nameWithOwner": "thysultan/stylis"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "stylis-plugin-rtl",
+                                    "repository": {
+                                        "nameWithOwner": "styled-components/stylis-plugin-rtl"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "typescript",
+                                    "repository": {
+                                        "nameWithOwner": "microsoft/TypeScript"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "vite",
+                                    "repository": {
+                                        "nameWithOwner": "vitejs/vite"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "webpack",
+                                    "repository": {
+                                        "nameWithOwner": "webpack/webpack"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "worker-loader",
+                                    "repository": {
+                                        "nameWithOwner": "webpack-contrib/worker-loader"
+                                    }
+                                }
+                            ]
+                        }
                     }
                 ]
             },
