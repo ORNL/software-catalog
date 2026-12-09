@@ -7583,7 +7583,12 @@
                 "nodes": []
             },
             "languages": {
-                "nodes": []
+                "nodes": [
+                    {
+                        "color": "#3572A5",
+                        "name": "Python"
+                    }
+                ]
             }
         },
         "ORNL/Restricted-Alternating-Anderson-Picard": {
@@ -22128,6 +22133,13 @@
                                 },
                                 {
                                     "packageManager": "PIP",
+                                    "packageName": "coverage",
+                                    "repository": {
+                                        "nameWithOwner": "coveragepy/coveragepy"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
                                     "packageName": "cryptography",
                                     "repository": {
                                         "nameWithOwner": "pyca/cryptography"
@@ -22317,6 +22329,13 @@
                                 },
                                 {
                                     "packageManager": "PIP",
+                                    "packageName": "importlib-metadata",
+                                    "repository": {
+                                        "nameWithOwner": "python/importlib_metadata"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
                                     "packageName": "iniconfig",
                                     "repository": {
                                         "nameWithOwner": "pytest-dev/iniconfig"
@@ -22463,6 +22482,11 @@
                                 },
                                 {
                                     "packageManager": "PIP",
+                                    "packageName": "jupyter-builder",
+                                    "repository": null
+                                },
+                                {
+                                    "packageManager": "PIP",
                                     "packageName": "jupyter-client",
                                     "repository": {
                                         "nameWithOwner": "jupyter/jupyter_client"
@@ -22550,6 +22574,11 @@
                                 },
                                 {
                                     "packageManager": "PIP",
+                                    "packageName": "lazy-importer",
+                                    "repository": null
+                                },
+                                {
+                                    "packageManager": "PIP",
                                     "packageName": "license-expression",
                                     "repository": {
                                         "nameWithOwner": "aboutcode-org/license-expression"
@@ -22593,34 +22622,6 @@
                                     "packageName": "matplotlib",
                                     "repository": {
                                         "nameWithOwner": "matplotlib/matplotlib"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "matplotlib-inline",
-                                    "repository": {
-                                        "nameWithOwner": "ipython/matplotlib-inline"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "mdit-py-plugins",
-                                    "repository": {
-                                        "nameWithOwner": "executablebooks/mdit-py-plugins"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "mdurl",
-                                    "repository": {
-                                        "nameWithOwner": "executablebooks/mdurl"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "minio",
-                                    "repository": {
-                                        "nameWithOwner": "minio/minio-py"
                                     }
                                 }
                             ]
