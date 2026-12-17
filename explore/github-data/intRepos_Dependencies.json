@@ -12499,6 +12499,13 @@
                                 },
                                 {
                                     "packageManager": "NPM",
+                                    "packageName": "@base-ui/utils",
+                                    "repository": {
+                                        "nameWithOwner": "mui/base-ui"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
                                     "packageName": "@cypress/request",
                                     "repository": {
                                         "nameWithOwner": "cypress-io/request"
@@ -12614,6 +12621,13 @@
                                     "packageName": "@emotion/weak-memoize",
                                     "repository": {
                                         "nameWithOwner": "emotion-js/emotion"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@floating-ui/utils",
+                                    "repository": {
+                                        "nameWithOwner": "floating-ui/floating-ui"
                                     }
                                 },
                                 {
@@ -12898,20 +12912,6 @@
                                 },
                                 {
                                     "packageManager": "NPM",
-                                    "packageName": "@mui/private-theming",
-                                    "repository": {
-                                        "nameWithOwner": "mui/material-ui"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@mui/styled-engine",
-                                    "repository": {
-                                        "nameWithOwner": "mui/material-ui"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
                                     "packageName": "@mui/styled-engine",
                                     "repository": {
                                         "nameWithOwner": "mui/material-ui"
@@ -12926,28 +12926,7 @@
                                 },
                                 {
                                     "packageManager": "NPM",
-                                    "packageName": "@mui/system",
-                                    "repository": {
-                                        "nameWithOwner": "mui/material-ui"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
                                     "packageName": "@mui/types",
-                                    "repository": {
-                                        "nameWithOwner": "mui/material-ui"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@mui/types",
-                                    "repository": {
-                                        "nameWithOwner": "mui/material-ui"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@mui/utils",
                                     "repository": {
                                         "nameWithOwner": "mui/material-ui"
                                     }
@@ -12976,6 +12955,13 @@
                                 {
                                     "packageManager": "NPM",
                                     "packageName": "@mui/x-internals",
+                                    "repository": {
+                                        "nameWithOwner": "mui/mui-x"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@mui/x-virtualizer",
                                     "repository": {
                                         "nameWithOwner": "mui/mui-x"
                                     }
@@ -13118,6 +13104,20 @@
                                     "packageName": "@next/swc-win32-arm64-msvc",
                                     "repository": {
                                         "nameWithOwner": "vercel/next.js"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@next/swc-win32-x64-msvc",
+                                    "repository": {
+                                        "nameWithOwner": "vercel/next.js"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@oxc-project/types",
+                                    "repository": {
+                                        "nameWithOwner": "oxc-project/oxc"
                                     }
                                 }
                             ]
