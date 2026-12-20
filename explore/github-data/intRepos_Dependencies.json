@@ -15718,6 +15718,13 @@
                                 },
                                 {
                                     "packageManager": "NPM",
+                                    "packageName": "@pinojs/redact",
+                                    "repository": {
+                                        "nameWithOwner": "pinojs/redact"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
                                     "packageName": "@xmldom/xmldom",
                                     "repository": {
                                         "nameWithOwner": "xmldom/xmldom"
@@ -15856,13 +15863,6 @@
                                 },
                                 {
                                     "packageManager": "NPM",
-                                    "packageName": "colorette",
-                                    "repository": {
-                                        "nameWithOwner": "jorgebucaran/colorette"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
                                     "packageName": "commander",
                                     "repository": {
                                         "nameWithOwner": "tj/commander.js"
@@ -15887,13 +15887,6 @@
                                     "packageName": "crc-32",
                                     "repository": {
                                         "nameWithOwner": "SheetJS/js-crc32"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "dateformat",
-                                    "repository": {
-                                        "nameWithOwner": "felixge/node-dateformat"
                                     }
                                 },
                                 {
@@ -15954,13 +15947,6 @@
                                 },
                                 {
                                     "packageManager": "NPM",
-                                    "packageName": "end-of-stream",
-                                    "repository": {
-                                        "nameWithOwner": "mafintosh/end-of-stream"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
                                     "packageName": "entities",
                                     "repository": {
                                         "nameWithOwner": "fb55/entities"
@@ -16017,13 +16003,6 @@
                                 },
                                 {
                                     "packageManager": "NPM",
-                                    "packageName": "fast-copy",
-                                    "repository": {
-                                        "nameWithOwner": "planttheidea/fast-copy"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
                                     "packageName": "fast-fifo",
                                     "repository": {
                                         "nameWithOwner": "mafintosh/fast-fifo"
@@ -16034,20 +16013,6 @@
                                     "packageName": "fast-glob",
                                     "repository": {
                                         "nameWithOwner": "mrmlnc/fast-glob"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "fast-redact",
-                                    "repository": {
-                                        "nameWithOwner": "davidmarkclements/fast-redact"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "fast-safe-stringify",
-                                    "repository": {
-                                        "nameWithOwner": "davidmarkclements/fast-safe-stringify"
                                     }
                                 },
                                 {
@@ -16143,13 +16108,6 @@
                                 },
                                 {
                                     "packageManager": "NPM",
-                                    "packageName": "help-me",
-                                    "repository": {
-                                        "nameWithOwner": "mcollina/help-me"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
                                     "packageName": "hpagent",
                                     "repository": {
                                         "nameWithOwner": "delvedor/hpagent"
@@ -16234,9 +16192,51 @@
                                 },
                                 {
                                     "packageManager": "NPM",
-                                    "packageName": "joycon",
+                                    "packageName": "js-yaml",
                                     "repository": {
-                                        "nameWithOwner": "egoist/joycon"
+                                        "nameWithOwner": "nodeca/js-yaml"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "json5",
+                                    "repository": {
+                                        "nameWithOwner": "json5/json5"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "lodash.clonedeep",
+                                    "repository": {
+                                        "nameWithOwner": "lodash/lodash"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "lunr",
+                                    "repository": {
+                                        "nameWithOwner": "olivernn/lunr.js"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "lunr-languages",
+                                    "repository": {
+                                        "nameWithOwner": "MihaiValentin/lunr-languages"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "math-intrinsics",
+                                    "repository": {
+                                        "nameWithOwner": "es-shims/math-intrinsics"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "mathjax-full",
+                                    "repository": {
+                                        "nameWithOwner": "mathjax/MathJax-src"
                                     }
                                 }
                             ]
