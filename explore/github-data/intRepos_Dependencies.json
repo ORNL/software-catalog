@@ -12282,19 +12282,6 @@
                 ]
             }
         },
-        "ORNL/oscar": {
-            "dependencyGraphManifests": {
-                "nodes": []
-            },
-            "languages": {
-                "nodes": [
-                    {
-                        "color": "#89e051",
-                        "name": "Shell"
-                    }
-                ]
-            }
-        },
         "ORNL/oscar-federation-hub": {
             "dependencyGraphManifests": {
                 "nodes": []
@@ -13415,7 +13402,82 @@
         },
         "ORNL/osh-oakridge-modules": {
             "dependencyGraphManifests": {
-                "nodes": []
+                "nodes": [
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/checkout",
+                                    "repository": {
+                                        "nameWithOwner": "actions/checkout"
+                                    }
+                                },
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/setup-java",
+                                    "repository": {
+                                        "nameWithOwner": "actions/setup-java"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/checkout",
+                                    "repository": {
+                                        "nameWithOwner": "actions/checkout"
+                                    }
+                                },
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/setup-java",
+                                    "repository": {
+                                        "nameWithOwner": "actions/setup-java"
+                                    }
+                                },
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "github/codeql-action/analyze",
+                                    "repository": {
+                                        "nameWithOwner": "github/codeql-action"
+                                    }
+                                },
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "github/codeql-action/init",
+                                    "repository": {
+                                        "nameWithOwner": "github/codeql-action"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/checkout",
+                                    "repository": {
+                                        "nameWithOwner": "actions/checkout"
+                                    }
+                                },
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/dependency-review-action",
+                                    "repository": {
+                                        "nameWithOwner": "actions/dependency-review-action"
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
             },
             "languages": {
                 "nodes": [
@@ -15572,710 +15634,6 @@
                                     "repository": {
                                         "nameWithOwner": "docker/setup-buildx-action"
                                     }
-                                }
-                            ]
-                        }
-                    },
-                    {
-                        "dependencies": {
-                            "nodes": [
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/asciidoc-loader",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/cli",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/content-aggregator",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/content-classifier",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/document-converter",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/expand-path-helper",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/file-publisher",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/logger",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/lunr-extension",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/navigation-builder",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/page-composer",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/playbook-builder",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/redirect-producer",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/site-generator",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/site-mapper",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/site-publisher",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/ui-loader",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/user-require-helper",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@asciidoctor/core",
-                                    "repository": {
-                                        "nameWithOwner": "asciidoctor/asciidoctor.js"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@cppalliance/antora-downloads-extension",
-                                    "repository": {
-                                        "nameWithOwner": "cppalliance/antora-downloads-extension"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@djencks/asciidoctor-mathjax",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@iarna/toml",
-                                    "repository": {
-                                        "nameWithOwner": "iarna/iarna-toml"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@nodelib/fs.scandir",
-                                    "repository": {
-                                        "nameWithOwner": "nodelib/nodelib"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@nodelib/fs.stat",
-                                    "repository": {
-                                        "nameWithOwner": "nodelib/nodelib"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@nodelib/fs.walk",
-                                    "repository": {
-                                        "nameWithOwner": "nodelib/nodelib"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@pinojs/redact",
-                                    "repository": {
-                                        "nameWithOwner": "pinojs/redact"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@xmldom/xmldom",
-                                    "repository": {
-                                        "nameWithOwner": "xmldom/xmldom"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "abort-controller",
-                                    "repository": {
-                                        "nameWithOwner": "mysticatea/abort-controller"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "antora",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "argparse",
-                                    "repository": {
-                                        "nameWithOwner": "nodeca/argparse"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "asciidoctor-opal-runtime",
-                                    "repository": {
-                                        "nameWithOwner": "asciidoctor/opal-node-runtime"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "async-lock",
-                                    "repository": {
-                                        "nameWithOwner": "rogierschouten/async-lock"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "atomic-sleep",
-                                    "repository": {
-                                        "nameWithOwner": "davidmarkclements/atomic-sleep"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "available-typed-arrays",
-                                    "repository": {
-                                        "nameWithOwner": "inspect-js/available-typed-arrays"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "b4a",
-                                    "repository": {
-                                        "nameWithOwner": "holepunchto/b4a"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "bare-events",
-                                    "repository": {
-                                        "nameWithOwner": "holepunchto/bare-events"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "base64-js",
-                                    "repository": {
-                                        "nameWithOwner": "beatgammit/base64-js"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "braces",
-                                    "repository": {
-                                        "nameWithOwner": "micromatch/braces"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "buffer",
-                                    "repository": {
-                                        "nameWithOwner": "coolaj86/browser-buffer"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "buffer-crc32",
-                                    "repository": {
-                                        "nameWithOwner": "brianloveswords/buffer-crc32"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "cache-directory",
-                                    "repository": {
-                                        "nameWithOwner": "strugee/node-cache-directory"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "call-bind",
-                                    "repository": {
-                                        "nameWithOwner": "ljharb/call-bind"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "call-bind-apply-helpers",
-                                    "repository": {
-                                        "nameWithOwner": "ljharb/call-bind-apply-helpers"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "call-bound",
-                                    "repository": {
-                                        "nameWithOwner": "ljharb/call-bound"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "clean-git-ref",
-                                    "repository": {
-                                        "nameWithOwner": "elicwhite/clean-git-ref"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "clone",
-                                    "repository": {
-                                        "nameWithOwner": "pvorb/clone"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "commander",
-                                    "repository": {
-                                        "nameWithOwner": "tj/commander.js"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "commander",
-                                    "repository": {
-                                        "nameWithOwner": "tj/commander.js"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "convict",
-                                    "repository": {
-                                        "nameWithOwner": "mozilla/node-convict"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "crc-32",
-                                    "repository": {
-                                        "nameWithOwner": "SheetJS/js-crc32"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "decompress-response",
-                                    "repository": {
-                                        "nameWithOwner": "sindresorhus/decompress-response"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "define-data-property",
-                                    "repository": {
-                                        "nameWithOwner": "ljharb/define-data-property"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "diff3",
-                                    "repository": {
-                                        "nameWithOwner": "Axosoft/diff3"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "dom-serializer",
-                                    "repository": {
-                                        "nameWithOwner": "cheeriojs/dom-serializer"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "domelementtype",
-                                    "repository": {
-                                        "nameWithOwner": "fb55/domelementtype"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "domhandler",
-                                    "repository": {
-                                        "nameWithOwner": "fb55/domhandler"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "domutils",
-                                    "repository": {
-                                        "nameWithOwner": "fb55/domutils"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "dunder-proto",
-                                    "repository": {
-                                        "nameWithOwner": "es-shims/dunder-proto"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "entities",
-                                    "repository": {
-                                        "nameWithOwner": "fb55/entities"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "es-define-property",
-                                    "repository": {
-                                        "nameWithOwner": "ljharb/es-define-property"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "es-errors",
-                                    "repository": {
-                                        "nameWithOwner": "ljharb/es-errors"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "es-object-atoms",
-                                    "repository": {
-                                        "nameWithOwner": "es-shims/es-object-atoms"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "esm",
-                                    "repository": {
-                                        "nameWithOwner": "standard-things/esm"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "event-target-shim",
-                                    "repository": {
-                                        "nameWithOwner": "mysticatea/event-target-shim"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "events",
-                                    "repository": {
-                                        "nameWithOwner": "browserify/events"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "events-universal",
-                                    "repository": {
-                                        "nameWithOwner": "holepunchto/events-universal"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "fast-fifo",
-                                    "repository": {
-                                        "nameWithOwner": "mafintosh/fast-fifo"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "fast-glob",
-                                    "repository": {
-                                        "nameWithOwner": "mrmlnc/fast-glob"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "fastq",
-                                    "repository": {
-                                        "nameWithOwner": "mcollina/fastq"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "fill-range",
-                                    "repository": {
-                                        "nameWithOwner": "jonschlinkert/fill-range"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "for-each",
-                                    "repository": {
-                                        "nameWithOwner": "Raynos/for-each"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "function-bind",
-                                    "repository": {
-                                        "nameWithOwner": "Raynos/function-bind"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "get-intrinsic",
-                                    "repository": {
-                                        "nameWithOwner": "ljharb/get-intrinsic"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "get-proto",
-                                    "repository": {
-                                        "nameWithOwner": "ljharb/get-proto"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "glob-parent",
-                                    "repository": {
-                                        "nameWithOwner": "gulpjs/glob-parent"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "gopd",
-                                    "repository": {
-                                        "nameWithOwner": "ljharb/gopd"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "handlebars",
-                                    "repository": {
-                                        "nameWithOwner": "handlebars-lang/handlebars.js"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "has-property-descriptors",
-                                    "repository": {
-                                        "nameWithOwner": "inspect-js/has-property-descriptors"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "has-symbols",
-                                    "repository": {
-                                        "nameWithOwner": "inspect-js/has-symbols"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "has-tostringtag",
-                                    "repository": {
-                                        "nameWithOwner": "inspect-js/has-tostringtag"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "hasown",
-                                    "repository": {
-                                        "nameWithOwner": "inspect-js/hasOwn"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "hpagent",
-                                    "repository": {
-                                        "nameWithOwner": "delvedor/hpagent"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "htmlparser2",
-                                    "repository": {
-                                        "nameWithOwner": "fb55/htmlparser2"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "ieee754",
-                                    "repository": {
-                                        "nameWithOwner": "feross/ieee754"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "ignore",
-                                    "repository": {
-                                        "nameWithOwner": "kaelzhang/node-ignore"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "inherits",
-                                    "repository": {
-                                        "nameWithOwner": "isaacs/inherits"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "is-callable",
-                                    "repository": {
-                                        "nameWithOwner": "inspect-js/is-callable"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "is-extglob",
-                                    "repository": {
-                                        "nameWithOwner": "micromatch/is-extglob"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "is-glob",
-                                    "repository": {
-                                        "nameWithOwner": "micromatch/is-glob"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "is-number",
-                                    "repository": {
-                                        "nameWithOwner": "jonschlinkert/is-number"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "is-typed-array",
-                                    "repository": {
-                                        "nameWithOwner": "inspect-js/is-typed-array"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "isarray",
-                                    "repository": {
-                                        "nameWithOwner": "juliangruber/isarray"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "isomorphic-git",
-                                    "repository": {
-                                        "nameWithOwner": "isomorphic-git/isomorphic-git"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "js-yaml",
-                                    "repository": {
-                                        "nameWithOwner": "nodeca/js-yaml"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "json5",
-                                    "repository": {
-                                        "nameWithOwner": "json5/json5"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "lodash.clonedeep",
-                                    "repository": {
-                                        "nameWithOwner": "lodash/lodash"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "lunr",
-                                    "repository": {
-                                        "nameWithOwner": "olivernn/lunr.js"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "lunr-languages",
-                                    "repository": {
-                                        "nameWithOwner": "MihaiValentin/lunr-languages"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "math-intrinsics",
-                                    "repository": {
-                                        "nameWithOwner": "es-shims/math-intrinsics"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "mathjax-full",
-                                    "repository": {
-                                        "nameWithOwner": "mathjax/MathJax-src"
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    {
-                        "dependencies": {
-                            "nodes": [
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/cli",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/lunr-extension",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@antora/site-generator",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@cppalliance/antora-downloads-extension",
-                                    "repository": {
-                                        "nameWithOwner": "cppalliance/antora-downloads-extension"
-                                    }
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "@djencks/asciidoctor-mathjax",
-                                    "repository": null
-                                },
-                                {
-                                    "packageManager": "NPM",
-                                    "packageName": "antora",
-                                    "repository": null
                                 }
                             ]
                         }
