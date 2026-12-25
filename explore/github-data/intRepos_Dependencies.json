@@ -12292,7 +12292,68 @@
         },
         "ORNL/oscar-federation-hub": {
             "dependencyGraphManifests": {
-                "nodes": []
+                "nodes": [
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/checkout",
+                                    "repository": {
+                                        "nameWithOwner": "actions/checkout"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/checkout",
+                                    "repository": {
+                                        "nameWithOwner": "actions/checkout"
+                                    }
+                                },
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "github/codeql-action/analyze",
+                                    "repository": {
+                                        "nameWithOwner": "github/codeql-action"
+                                    }
+                                },
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "github/codeql-action/init",
+                                    "repository": {
+                                        "nameWithOwner": "github/codeql-action"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/checkout",
+                                    "repository": {
+                                        "nameWithOwner": "actions/checkout"
+                                    }
+                                },
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/dependency-review-action",
+                                    "repository": {
+                                        "nameWithOwner": "actions/dependency-review-action"
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
             },
             "languages": {
                 "nodes": [
@@ -12305,7 +12366,649 @@
         },
         "ORNL/oscar-regression": {
             "dependencyGraphManifests": {
-                "nodes": []
+                "nodes": [
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/checkout",
+                                    "repository": {
+                                        "nameWithOwner": "actions/checkout"
+                                    }
+                                },
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/setup-node",
+                                    "repository": {
+                                        "nameWithOwner": "actions/setup-node"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/aix-ppc64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/android-arm",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/android-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/android-x64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/darwin-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/darwin-x64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/freebsd-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/freebsd-x64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/linux-arm",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/linux-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/linux-ia32",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/linux-loong64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/linux-mips64el",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/linux-ppc64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/linux-riscv64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/linux-s390x",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/linux-x64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/netbsd-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/netbsd-x64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/openbsd-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/openbsd-x64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/openharmony-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/sunos-x64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/win32-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/win32-ia32",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@esbuild/win32-x64",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@napi-rs/canvas",
+                                    "repository": {
+                                        "nameWithOwner": "Brooooooklyn/canvas"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@napi-rs/canvas-android-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "Brooooooklyn/canvas"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@napi-rs/canvas-darwin-arm64",
+                                    "repository": {
+                                        "nameWithOwner": "Brooooooklyn/canvas"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@napi-rs/canvas-darwin-x64",
+                                    "repository": {
+                                        "nameWithOwner": "Brooooooklyn/canvas"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@napi-rs/canvas-linux-arm-gnueabihf",
+                                    "repository": {
+                                        "nameWithOwner": "Brooooooklyn/canvas"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@napi-rs/canvas-linux-arm64-gnu",
+                                    "repository": {
+                                        "nameWithOwner": "Brooooooklyn/canvas"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@napi-rs/canvas-linux-arm64-musl",
+                                    "repository": {
+                                        "nameWithOwner": "Brooooooklyn/canvas"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@napi-rs/canvas-linux-riscv64-gnu",
+                                    "repository": {
+                                        "nameWithOwner": "Brooooooklyn/canvas"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@napi-rs/canvas-linux-x64-gnu",
+                                    "repository": {
+                                        "nameWithOwner": "Brooooooklyn/canvas"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@napi-rs/canvas-linux-x64-musl",
+                                    "repository": {
+                                        "nameWithOwner": "Brooooooklyn/canvas"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@napi-rs/canvas-win32-x64-msvc",
+                                    "repository": {
+                                        "nameWithOwner": "Brooooooklyn/canvas"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@types/node",
+                                    "repository": {
+                                        "nameWithOwner": "DefinitelyTyped/DefinitelyTyped"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@types/offscreencanvas",
+                                    "repository": {
+                                        "nameWithOwner": "DefinitelyTyped/DefinitelyTyped"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@types/qrcode",
+                                    "repository": {
+                                        "nameWithOwner": "DefinitelyTyped/DefinitelyTyped"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "ansi-regex",
+                                    "repository": {
+                                        "nameWithOwner": "chalk/ansi-regex"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "ansi-styles",
+                                    "repository": {
+                                        "nameWithOwner": "chalk/ansi-styles"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "camelcase",
+                                    "repository": {
+                                        "nameWithOwner": "sindresorhus/camelcase"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "cliui",
+                                    "repository": {
+                                        "nameWithOwner": "yargs/cliui"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "color-convert",
+                                    "repository": {
+                                        "nameWithOwner": "Qix-/color-convert"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "color-name",
+                                    "repository": {
+                                        "nameWithOwner": "colorjs/color-name"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "decamelize",
+                                    "repository": {
+                                        "nameWithOwner": "sindresorhus/decamelize"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "dijkstrajs",
+                                    "repository": {
+                                        "nameWithOwner": "tcort/dijkstrajs"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "emoji-regex",
+                                    "repository": {
+                                        "nameWithOwner": "mathiasbynens/emoji-regex"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "esbuild",
+                                    "repository": {
+                                        "nameWithOwner": "evanw/esbuild"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "find-up",
+                                    "repository": {
+                                        "nameWithOwner": "sindresorhus/find-up"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "fsevents",
+                                    "repository": {
+                                        "nameWithOwner": "fsevents/fsevents"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "get-caller-file",
+                                    "repository": {
+                                        "nameWithOwner": "stefanpenner/get-caller-file"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "is-fullwidth-code-point",
+                                    "repository": {
+                                        "nameWithOwner": "sindresorhus/is-fullwidth-code-point"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "locate-path",
+                                    "repository": {
+                                        "nameWithOwner": "sindresorhus/locate-path"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "p-limit",
+                                    "repository": {
+                                        "nameWithOwner": "sindresorhus/p-limit"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "p-locate",
+                                    "repository": {
+                                        "nameWithOwner": "sindresorhus/p-locate"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "p-try",
+                                    "repository": {
+                                        "nameWithOwner": "sindresorhus/p-try"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "path-exists",
+                                    "repository": {
+                                        "nameWithOwner": "sindresorhus/path-exists"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "pdf-parse",
+                                    "repository": {
+                                        "nameWithOwner": "mehmet-kozan/pdf-parse"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "pdfjs-dist",
+                                    "repository": {
+                                        "nameWithOwner": "mozilla/pdf.js"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "playwright",
+                                    "repository": {
+                                        "nameWithOwner": "microsoft/playwright"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "playwright-core",
+                                    "repository": {
+                                        "nameWithOwner": "microsoft/playwright"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "pngjs",
+                                    "repository": {
+                                        "nameWithOwner": "pngjs/pngjs"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "qr-scanner",
+                                    "repository": {
+                                        "nameWithOwner": "nimiq/qr-scanner"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "qrcode",
+                                    "repository": {
+                                        "nameWithOwner": "soldair/node-qrcode"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "require-directory",
+                                    "repository": {
+                                        "nameWithOwner": "troygoode/node-require-directory"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "require-main-filename",
+                                    "repository": {
+                                        "nameWithOwner": "yargs/require-main-filename"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "set-blocking",
+                                    "repository": {
+                                        "nameWithOwner": "yargs/set-blocking"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "string-width",
+                                    "repository": {
+                                        "nameWithOwner": "sindresorhus/string-width"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "strip-ansi",
+                                    "repository": {
+                                        "nameWithOwner": "chalk/strip-ansi"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "tsx",
+                                    "repository": {
+                                        "nameWithOwner": "privatenumber/tsx"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "typescript",
+                                    "repository": {
+                                        "nameWithOwner": "microsoft/TypeScript"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "undici-types",
+                                    "repository": {
+                                        "nameWithOwner": "nodejs/undici"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "which-module",
+                                    "repository": {
+                                        "nameWithOwner": "nexdrew/which-module"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "wrap-ansi",
+                                    "repository": {
+                                        "nameWithOwner": "chalk/wrap-ansi"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "y18n",
+                                    "repository": {
+                                        "nameWithOwner": "yargs/y18n"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "yargs",
+                                    "repository": {
+                                        "nameWithOwner": "yargs/yargs"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "yargs-parser",
+                                    "repository": {
+                                        "nameWithOwner": "yargs/yargs-parser"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@types/node",
+                                    "repository": {
+                                        "nameWithOwner": "DefinitelyTyped/DefinitelyTyped"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "@types/qrcode",
+                                    "repository": {
+                                        "nameWithOwner": "DefinitelyTyped/DefinitelyTyped"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "pdf-parse",
+                                    "repository": {
+                                        "nameWithOwner": "mehmet-kozan/pdf-parse"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "playwright",
+                                    "repository": {
+                                        "nameWithOwner": "microsoft/playwright"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "qr-scanner",
+                                    "repository": {
+                                        "nameWithOwner": "nimiq/qr-scanner"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "qrcode",
+                                    "repository": {
+                                        "nameWithOwner": "soldair/node-qrcode"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "tsx",
+                                    "repository": {
+                                        "nameWithOwner": "privatenumber/tsx"
+                                    }
+                                },
+                                {
+                                    "packageManager": "NPM",
+                                    "packageName": "typescript",
+                                    "repository": {
+                                        "nameWithOwner": "microsoft/TypeScript"
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
             },
             "languages": {
                 "nodes": [
@@ -15039,13 +15742,6 @@
                                 },
                                 {
                                     "packageManager": "PIP",
-                                    "packageName": "docutils",
-                                    "repository": {
-                                        "nameWithOwner": "jwilk-mirrors/docutils"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
                                     "packageName": "fonttools",
                                     "repository": {
                                         "nameWithOwner": "fonttools/fonttools"
@@ -15301,13 +15997,6 @@
                                     "packageName": "spglib",
                                     "repository": {
                                         "nameWithOwner": "spglib/spglib"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "sphinx",
-                                    "repository": {
-                                        "nameWithOwner": "sphinx-doc/sphinx"
                                     }
                                 },
                                 {
