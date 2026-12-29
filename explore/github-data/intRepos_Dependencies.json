@@ -16105,6 +16105,283 @@
                             "nodes": [
                                 {
                                     "packageManager": "PIP",
+                                    "packageName": "absl-py",
+                                    "repository": {
+                                        "nameWithOwner": "abseil/abseil-py"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "antlr4-python3-runtime",
+                                    "repository": {
+                                        "nameWithOwner": "openkylin/python3-antlr4"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "attrs",
+                                    "repository": {
+                                        "nameWithOwner": "python-attrs/attrs"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "chex",
+                                    "repository": {
+                                        "nameWithOwner": "google-deepmind/chex"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "cloudpickle",
+                                    "repository": {
+                                        "nameWithOwner": "cloudpipe/cloudpickle"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "decorator",
+                                    "repository": {
+                                        "nameWithOwner": "micheles/decorator"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "deepqmc",
+                                    "repository": {
+                                        "nameWithOwner": "deepqmc/deepqmc"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "distrax",
+                                    "repository": {
+                                        "nameWithOwner": "google-deepmind/distrax"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "dm-haiku",
+                                    "repository": {
+                                        "nameWithOwner": "google-deepmind/dm-haiku"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "dm-tree",
+                                    "repository": {
+                                        "nameWithOwner": "google-deepmind/tree"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "gast",
+                                    "repository": {
+                                        "nameWithOwner": "serge-sans-paille/gast"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "h5py",
+                                    "repository": {
+                                        "nameWithOwner": "h5py/h5py"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "hydra-core",
+                                    "repository": {
+                                        "nameWithOwner": "hydra-ecosystem/hydra"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "immutabledict",
+                                    "repository": {
+                                        "nameWithOwner": "corenting/immutabledict"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "jax",
+                                    "repository": {
+                                        "nameWithOwner": "jax-ml/jax"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "jax-dataclasses",
+                                    "repository": {
+                                        "nameWithOwner": "brentyi/jax_dataclasses"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "jaxlib",
+                                    "repository": {
+                                        "nameWithOwner": "jax-ml/jax"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "jmp",
+                                    "repository": {
+                                        "nameWithOwner": "google-deepmind/jmp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "kfac-jax",
+                                    "repository": {
+                                        "nameWithOwner": "google-deepmind/kfac-jax"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "ml-dtypes",
+                                    "repository": null
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "numpy",
+                                    "repository": {
+                                        "nameWithOwner": "numpy/numpy"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "omegaconf",
+                                    "repository": {
+                                        "nameWithOwner": "hydra-ecosystem/omegaconf"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "opt-einsum",
+                                    "repository": {
+                                        "nameWithOwner": "dgasmith/opt_einsum"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "optax",
+                                    "repository": {
+                                        "nameWithOwner": "google-deepmind/optax"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "packaging",
+                                    "repository": {
+                                        "nameWithOwner": "pypa/packaging"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "protobuf",
+                                    "repository": {
+                                        "nameWithOwner": "protocolbuffers/protobuf"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "pyscf",
+                                    "repository": {
+                                        "nameWithOwner": "pyscf/pyscf"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "pyyaml",
+                                    "repository": {
+                                        "nameWithOwner": "yaml/pyyaml"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "scipy",
+                                    "repository": {
+                                        "nameWithOwner": "scipy/scipy"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "setuptools",
+                                    "repository": {
+                                        "nameWithOwner": "pypa/setuptools"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "six",
+                                    "repository": {
+                                        "nameWithOwner": "benjaminp/six"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "tabulate",
+                                    "repository": {
+                                        "nameWithOwner": "astanin/python-tabulate"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "tensorboardx",
+                                    "repository": {
+                                        "nameWithOwner": "lanpa/tensorboardX"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "tfp-nightly",
+                                    "repository": {
+                                        "nameWithOwner": "tensorflow/probability"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "toolz",
+                                    "repository": {
+                                        "nameWithOwner": "pytoolz/toolz"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "tqdm",
+                                    "repository": {
+                                        "nameWithOwner": "tqdm/tqdm"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "typing-extensions",
+                                    "repository": {
+                                        "nameWithOwner": "python/typing"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "uncertainties",
+                                    "repository": {
+                                        "nameWithOwner": "lmfit/uncertainties"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "wrapt",
+                                    "repository": {
+                                        "nameWithOwner": "GrahamDumpleton/wrapt"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "PIP",
                                     "packageName": "h5py",
                                     "repository": {
                                         "nameWithOwner": "h5py/h5py"
